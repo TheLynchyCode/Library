@@ -1,0 +1,21 @@
+.container {
+  width: 800px;
+  margin: auto;
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  row-gap: 0.5rem;
+}
+
+.card {
+  background-color: #333;
+  color: white;
+  border: 1px solid green;
+  width: 250px;
+  height: 200px;
+  justify-items: center;
+  align-content: center;
+}
+
+.card .id {
+  font-size: 0.8rem;
+}
