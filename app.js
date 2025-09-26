@@ -38,3 +38,5 @@ function loopBooks() {
     containerDiv.appendChild(card);
   }
 }
+
+loopBooks();
